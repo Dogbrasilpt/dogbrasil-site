@@ -1,0 +1,7 @@
+body{margin:0;background:#111;color:#fff;font-family:Arial}
+.hero{height:100vh;background:linear-gradient(135deg,#111,#2b0000);display:flex;align-items:center;justify-content:center;text-align:center}
+.overlay{padding:20px}.hero h1{font-size:64px;color:#ffd000}
+.buttons{display:flex;gap:15px;justify-content:center;flex-wrap:wrap}
+.btn{padding:14px 24px;border-radius:8px;color:#fff;text-decoration:none;font-weight:bold}
+.whats{background:#25D366}.glovo{background:#f4c300;color:#111}.uber{background:#000;border:1px solid #555}
+.combo{background:#d40000;padding:40px;text-align:center}
